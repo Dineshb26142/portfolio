@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1021" />
+      <stop offset="100%" stop-color="#1A1338" />
+    </linearGradient>
+    <linearGradient id="ai-acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ai-bg)" />
+  <circle cx="510" cy="80" r="140" fill="#8B5CF6" fill-opacity="0.14" />
+  <circle cx="130" cy="300" r="120" fill="#3B82F6" fill-opacity="0.12" />
+  <!-- Browser window -->
+  <rect x="64" y="42" width="512" height="276" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+  <rect x="64" y="42" width="512" height="36" rx="16" fill="#1E293B" />
+  <circle cx="92" cy="60" r="5" fill="#F43F5E" fill-opacity="0.8" />
+  <circle cx="110" cy="60" r="5" fill="#F59E0B" fill-opacity="0.8" />
+  <circle cx="128" cy="60" r="5" fill="#10B981" fill-opacity="0.8" />
+  <rect x="180" y="52" width="280" height="16" rx="8" fill="#0F172A" />
+  <!-- Interview Video / AI Waveform Card -->
+  <rect x="92" y="100" width="220" height="186" rx="12" fill="#162036" stroke="#8B5CF6" stroke-opacity="0.45" />
+  <circle cx="202" cy="162" r="30" fill="#1E293B" stroke="url(#ai-acc)" stroke-width="2.5" />
+  <path d="M174 226 C174 206 186 196 202 196 C218 196 230 206 230 226" fill="#334155" />
+  <!-- Voice waveform -->
+  <rect x="132" y="252" width="6" height="14" rx="3" fill="#A78BFA" />
+  <rect x="146" y="244" width="6" height="22" rx="3" fill="#8B5CF6" />
+  <rect x="160" y="238" width="6" height="28" rx="3" fill="#6366F1" />
+  <rect x="174" y="246" width="6" height="20" rx="3" fill="#3B82F6" />
+  <rect x="188" y="234" width="6" height="32" rx="3" fill="#38BDF8" />
+  <rect x="202" y="242" width="6" height="24" rx="3" fill="#8B5CF6" />
+  <rect x="216" y="248" width="6" height="18" rx="3" fill="#A78BFA" />
+  <rect x="230" y="240" width="6" height="26" rx="3" fill="#38BDF8" />
+  <rect x="244" y="250" width="6" height="16" rx="3" fill="#6366F1" />
+  <rect x="258" y="254" width="6" height="12" rx="3" fill="#A78BFA" />
+  <!-- NLP Response Analysis Panel -->
+  <rect x="332" y="100" width="216" height="86" rx="12" fill="#162036" stroke="#334155" />
+  <rect x="348" y="118" width="94" height="10" rx="5" fill="url(#ai-acc)" />
+  <rect x="348" y="138" width="180" height="8" rx="4" fill="#475569" />
+  <rect x="348" y="154" width="152" height="8" rx="4" fill="#334155" />
+  <rect x="348" y="170" width="120" height="6" rx="3" fill="#334155" />
+
+  <rect x="332" y="200" width="216" height="86" rx="12" fill="#162036" stroke="#3B82F6" stroke-opacity="0.4" />
+  <rect x="348" y="218" width="76" height="10" rx="5" fill="#38BDF8" />
+  <rect x="348" y="238" width="172" height="8" rx="4" fill="#475569" />
+  <rect x="348" y="254" width="140" height="8" rx="4" fill="#334155" />
+  <circle cx="516" cy="223" r="10" fill="#8B5CF6" fill-opacity="0.25" stroke="#A78BFA" stroke-width="1.5" />
+  <path d="M512 223 L515 226 L521 220" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

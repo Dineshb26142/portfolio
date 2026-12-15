@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060913" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="960" cy="140" r="240" fill="#8B5CF6" fill-opacity="0.14" />
+  <circle cx="240" cy="520" r="220" fill="#3B82F6" fill-opacity="0.12" />
+  <rect x="88" y="96" width="84" height="84" rx="20" fill="#0F172A" stroke="url(#accent)" stroke-width="3" />
+  <text x="130" y="149" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="34" fill="url(#accent)">DB</text>
+  <text x="88" y="290" font-family="Inter, sans-serif" font-weight="800" font-size="72" fill="#F8FAFC">Dinesh B</text>
+  <text x="88" y="362" font-family="Inter, sans-serif" font-weight="600" font-size="34" fill="url(#accent)">Aspiring Software Developer &amp; AI/ML Enthusiast</text>
+  <text x="88" y="438" font-family="Inter, sans-serif" font-weight="400" font-size="26" fill="#94A3B8">Python • C++ • MongoDB • Web Development • AI/ML Fundamentals</text>
+  <text x="88" y="520" font-family="Inter, sans-serif" font-weight="500" font-size="22" fill="#64748B">Chennai, Tamil Nadu, India</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="prof-bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <linearGradient id="prof-ring" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+    <radialGradient id="prof-glow" cx="50%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#prof-bg)" />
+  <circle cx="200" cy="180" r="160" fill="url(#prof-glow)" />
+  <!-- Subtle developer grid lines -->
+  <path d="M0 100 H400 M0 200 H400 M0 300 H400 M100 0 V400 M200 0 V400 M300 0 V400" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+  <!-- Silhouette / Stylized Avatar -->
+  <circle cx="200" cy="152" r="56" fill="#1E293B" stroke="url(#prof-ring)" stroke-width="3" />
+  <path d="M104 344 C104 274 146 236 200 236 C254 236 296 274 296 344" fill="#1E293B" stroke="url(#prof-ring)" stroke-width="3" stroke-linecap="round" />
+  <!-- Initials & subtle label -->
+  <text x="200" y="164" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="38" fill="url(#prof-ring)">DB</text>
+  <rect x="122" y="346" width="156" height="26" rx="13" fill="#0F172A" fill-opacity="0.85" stroke="#8B5CF6" stroke-opacity="0.4" />
+  <text x="200" y="363" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="600" font-size="11" fill="#CBD5E1" letter-spacing="0.5">REPLACE WITH dinesh.png</text>
+</svg>

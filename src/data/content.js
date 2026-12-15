@@ -23,7 +23,7 @@ export const portfolioContent = {
     languages: ['Tamil', 'English'],
     profileImage: dineshPhoto,
     profileAlt: 'Dinesh B - Software Developer & AI/ML Enthusiast',
-    resumeUrl: './resume.pdf',
+    resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
     resumeFileName: 'Dinesh_B_Resume.pdf',
   },
 

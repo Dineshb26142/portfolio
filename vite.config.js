@@ -2,9 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-// For GitHub Pages:
-// - Set base to './' for relative asset paths, or '/<your-repo-name>/' for project pages.
+// Configured for GitHub Pages at https://dineshb26142.github.io/portfolio/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: './',
+  base: '/portfolio/',
 });

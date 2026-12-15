@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://Dineshb26142.github.io/portfolio/",
+  "homepage": "https://dineshb26142.github.io/portfolio/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
